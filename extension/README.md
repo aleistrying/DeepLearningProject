@@ -50,4 +50,4 @@ The MLP in Karpathy's script concatenates all 16 character slots; the MLP in our
 The runs are exported to a separate store, `mlflow/mlflow_extension.db`, so David's `mlflow.db` stays untouched. From the repo root:
 `mlflow ui --backend-store-uri sqlite:///extension/mlflow/mlflow_extension.db`.
 Experiment `makemore-spanish-names` holds the six runs made with Karpathy's script (with model weights as artifacts) and
-`fair-comparison` holds nine runs; the first transformer run there (1,000 steps) was a smoke test.
+`fair-comparison` holds the eight fair-comparison runs, and `english-reproduction` the six English runs.
