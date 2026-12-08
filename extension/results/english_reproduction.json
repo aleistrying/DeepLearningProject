@@ -1,0 +1,38 @@
+{
+  "bigram": {
+    "final_train": 2.461,
+    "final_test": 2.455,
+    "best_test": 2.455,
+    "steps": 9500
+  },
+  "bow": {
+    "final_train": 2.194,
+    "final_test": 2.184,
+    "best_test": 2.184,
+    "steps": 9500
+  },
+  "mlp": {
+    "final_train": 2.039,
+    "final_test": 2.061,
+    "best_test": 2.061,
+    "steps": 9500
+  },
+  "rnn": {
+    "final_train": 2.078,
+    "final_test": 2.083,
+    "best_test": 2.083,
+    "steps": 9500
+  },
+  "gru": {
+    "final_train": 2.012,
+    "final_test": 2.042,
+    "best_test": 2.041,
+    "steps": 9500
+  },
+  "transformer": {
+    "final_train": 1.876,
+    "final_test": 1.979,
+    "best_test": 1.972,
+    "steps": 9500
+  }
+}
