@@ -51,3 +51,8 @@ The runs are exported to a separate store, `mlflow/mlflow_extension.db`, so Davi
 `mlflow ui --backend-store-uri sqlite:///extension/mlflow/mlflow_extension.db`.
 Experiment `makemore-spanish-names` holds the six runs made with Karpathy's script (with model weights as artifacts) and
 `fair-comparison` holds the eight fair-comparison runs, and `english-reproduction` the six English runs.
+
+What every run records:
+- **Parameters:** model type, data file and size, steps, batch size, learning rate, architecture (layers, heads, embedding size; for the MLP: context 3, embedding 10, hidden 200, BatchNorm), and how the split or checkpoint was chosen.
+- **Metrics:** train and test loss (plus dev loss for the fair comparison), and the loss curve every 500 steps.
+- **Artifacts:** the trained model's weights and biases (`.pt` state dict) for all 20 runs.
