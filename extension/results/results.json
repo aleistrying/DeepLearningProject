@@ -1,0 +1,50 @@
+{
+  "es_bigram": {
+    "final_train": 2.587,
+    "final_test": 2.596,
+    "best_test": 2.596,
+    "last_eval_step": 3500
+  },
+  "es_mlp": {
+    "final_train": 2.033,
+    "final_test": 2.158,
+    "best_test": 2.158,
+    "last_eval_step": 3500
+  },
+  "es_transformer": {
+    "final_train": 1.68,
+    "final_test": 2.163,
+    "best_test": 2.125,
+    "last_eval_step": 3500
+  },
+  "big_mlp": {
+    "final_train": 2.118,
+    "final_test": 2.164,
+    "best_test": 2.164,
+    "last_eval_step": 7500
+  },
+  "big_transformer": {
+    "final_train": 1.817,
+    "final_test": 2.092,
+    "best_test": 2.087,
+    "last_eval_step": 7500
+  },
+  "sur_transformer": {
+    "final_train": 1.992,
+    "final_test": 2.11,
+    "best_test": 2.103,
+    "last_eval_step": 7500
+  },
+  "huge_noaccent": {
+    "final_train": 1.887,
+    "final_test": 2.031,
+    "best_test": 2.031,
+    "last_eval_step": 9500
+  },
+  "huge_accent": {
+    "final_train": 1.906,
+    "final_test": 2.066,
+    "best_test": 2.066,
+    "last_eval_step": 9500
+  }
+}
